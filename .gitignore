@@ -1,0 +1,35 @@
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+.build/
+build/
+dist/
+.eggs/
+.python-version
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# VSCode and IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Hugging Face and model caches
+.huggingface/
+.hf_cache/
+.cache/
+
+# CTranslate2 converted models (if placed locally)
+ct2_models/
