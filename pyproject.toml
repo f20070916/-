@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realtime-jp-zh"
+version = "0.1.0"
+description = "Real-time Japanese to Chinese translator (desktop)."
+readme = "README_zh.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "RealtimeJPZH Team" }
+]
+keywords = ["speech", "translation", "whisper", "realtime", "webrtcvad", "PySide6"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+# Core runtime dependencies
+# Note: GPU support for faster-whisper/ctranslate2 may require separate CUDA packages.
+dependencies = [
+  "PySide6>=6.6",
+  "faster-whisper>=0.10.0",
+  "webrtcvad>=2.0.10",
+  "sounddevice>=0.4",
+  "soundcard>=0.4",
+  "ctranslate2>=4.0",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+  "black>=24.3",
+  "isort>=5.13",
+  "flake8>=6.1",
+  "mypy>=1.6",
+  "pytest>=7.4",
+  "pytest-cov>=4.1",
+  "pre-commit>=3.6",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.flake8]
+max-line-length = 100
+extend-ignore = ["E203", "W503"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_unused_configs = true
+ignore_missing_imports = true
+pretty = true
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q"
+pythonpath = ["."]
