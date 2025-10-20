@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Local caches and temp
+*.log
+*.tmp
+*.temp
+*.part
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+/local/
+/models/
+/secrets/
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
