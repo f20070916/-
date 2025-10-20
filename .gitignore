@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+.env
+.venv
+venv/
+.envrc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qt/PySide
+*.pyi
+*.qrc
+*.ui
+*.qmlc
+*.jsc
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Misc
+*.bak
+*.tmp
