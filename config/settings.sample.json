@@ -1,0 +1,35 @@
+{
+  "asr": {
+    "provider": "faster-whisper",
+    "model": "auto",
+    "device": "auto",
+    "compute_type": "auto",
+    "beam_size": 5,
+    "language": "ja"
+  },
+  "mt": {
+    "provider": "ctranslate2",
+    "model": "auto",
+    "device": "auto",
+    "beam_size": 4
+  },
+  "vad": {
+    "provider": "webrtcvad",
+    "aggressiveness": 2
+  },
+  "audio": {
+    "input_device": "default",
+    "output_device": "default",
+    "sample_rate": 16000,
+    "block_size": 2048
+  },
+  "ui": {
+    "theme": "auto",
+    "language": "zh"
+  },
+  "paths": {
+    "cache_dir": "auto",
+    "models_dir": "auto",
+    "logs_dir": "auto"
+  }
+}
